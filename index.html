@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>UltraBip Cockpit</title>
+<link rel='stylesheet' href='style.css'>
+</head>
+<body>
+<h1>UltraBip Cockpit</h1>
+<div class='status-row'>
+  <div id='led' class='led red'></div>
+  <span id='status-text'>Déconnecté</span>
+</div>
+<div class='compass'>
+  <img src='compass.png' class='compass-base'/>
+  <div id='heading-arrow' class='arrow heading'>▲</div>
+  <div id='wind-arrow' class='arrow wind'>▲</div>
+</div>
+<div class='data'>
+  <p>Heure : <span id='clock'>--:--:--</span></p>
+  <p>Temps de vol : <span id='flight-time'>00:00</span></p>
+  <p>Altitude baro : <span id='alt-baro'>--</span> m</p>
+  <p>Altitude GPS : <span id='alt-gps'>--</span> m</p>
+  <p>Vario : <span id='vario'>--</span> m/s</p>
+  <p>Vitesse sol : <span id='speed'>--</span> km/h</p>
+</div>
+<div class='switch-row'>
+  <label>LiveTrack24</label>
+  <label class='switch'>
+    <input type='checkbox' id='live24switch'>
+    <span class='slider'></span>
+  </label>
+</div>
+<div class='switch-row'>
+  <label>PureTrack</label>
+  <label class='switch'>
+    <input type='checkbox' id='puretrackswitch'>
+    <span class='slider'></span>
+  </label>
+</div>
+<button id='startBtn' onclick='toggleTracking()'>START</button>
+<script src='script.js'></script>
+</body>
+</html>
